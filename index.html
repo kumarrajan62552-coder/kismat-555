@@ -1,152 +1,141 @@
 <!DOCTYPE html>
-<html lang="hi">
+<html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <!-- Meta Pixel Code -->
-    <script>
-    !function(f,b,e,v,n,t,s)
-    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-    n.queue=[];t=b.createElement(e);t.async=!0;
-    t.src=v;s=b.getElementsByTagName(e)[0];
-    s.parentNode.insertBefore(t,s)}(window, document,'script',
-    'https://connect.facebook.net/en_US/fbevents.js');
-    fbq('init', '3003825033287548');
-    fbq('track', 'PageView');
-    </script>
-    <noscript><img height="1" width="1" style="display:none"
-    src="https://www.facebook.com/tr?id=3003825033287548&ev=PageView&noscript=1"
-    /></noscript>
-    <!-- End Meta Pixel Code -->
-    <title>Kismat 555 - Official App</title>
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
-    <style>
-        body {
-            font-family: 'Poppins', sans-serif;
-            background: radial-gradient(circle at top, #1e1b4b 0%, #090d16 70%);
-            color: #ffffff;
-            min-height: 100vh;
-        }
-        .gold-gradient {
-            background: linear-gradient(135deg, #fde047 0%, #eab308 50%, #ca8a04 100%);
-        }
-        .gold-text {
-            background: linear-gradient(to right, #fef08a, #facc15, #eab308);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-        }
-        .pulse-btn {
-            animation: pulse-shadow 2s infinite;
-        }
-        @keyframes pulse-shadow {
-            0% { box-shadow: 0 0 0 0 rgba(234, 179, 8, 0.7); }
-            70% { box-shadow: 0 0 0 15px rgba(234, 179, 8, 0); }
-            100% { box-shadow: 0 0 0 0 rgba(234, 179, 8, 0); }
-        }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Meta Pixel Code -->
+  <script>
+  !function(f,b,e,v,n,t,s)
+  {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+  n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+  if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+  n.queue=[];t=b.createElement(e);t.async=!0;
+  t.src=v;s=b.getElementsByTagName(e)[0];
+  s.parentNode.insertBefore(t,s)}(window, document,'script',
+  'https://connect.facebook.net/en_US/fbevents.js');
+  fbq('init', '3003825033287548');
+  fbq('track', 'PageView');
+  </script>
+  <noscript><img height="1" width="1" style="display:none"
+  src="https://www.facebook.com/tr?id=3003825033287548&ev=PageView&noscript=1"
+  /></noscript>
+  <!-- End Meta Pixel Code -->
+  <title>Kismat 555 | Android App</title>
+  <meta name="theme-color" content="#06172b">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; min-height: 100vh; padding: 34px 16px;
+      display: flex; align-items: center; justify-content: center;
+      color: #f8fbff; font-family: Inter, Arial, sans-serif;
+      background: radial-gradient(ellipse at 50% 0%, #103c65 0%, #071d35 42%, #041225 100%);
+    }
+    .shell {
+      width: 100%; max-width: 526px; position: relative; overflow: hidden;
+      padding: 48px 36px 38px; text-align: center; border-radius: 38px;
+      background: linear-gradient(155deg, rgba(12,36,62,.98), rgba(4,19,36,.98));
+      border: 1px solid rgba(39,160,221,.42);
+      box-shadow: 0 24px 80px rgba(0,0,0,.38), inset 0 1px 0 rgba(255,255,255,.06);
+    }
+    .shell:before {
+      content: ""; position: absolute; top: 0; left: 8%; right: 8%; height: 4px;
+      background: linear-gradient(90deg, transparent, #08d6c2, #27a8ff, transparent);
+      border-radius: 99px;
+    }
+    .logo-wrap {
+      width: 164px; height: 164px; margin: 0 auto 27px; padding: 7px;
+      border-radius: 50%; position: relative;
+      background: linear-gradient(140deg, #00d7c4, #087be8, #123b9d);
+      box-shadow: 0 0 0 8px rgba(14,145,221,.10), 0 0 34px rgba(0,177,255,.32);
+    }
+    .logo-wrap img {
+      width: 100%; height: 100%; display: block; object-fit: cover;
+      border-radius: 50%; border: 3px solid #082b50; background: #06172b;
+    }
+    .app-pill {
+      display: inline-flex; align-items: center; gap: 10px;
+      padding: 10px 20px; margin-bottom: 22px; border-radius: 99px;
+      color: #75eadd; background: rgba(0,190,190,.09);
+      border: 1px solid rgba(49,205,210,.36);
+      font-size: 12px; font-weight: 800; letter-spacing: 1.6px;
+    }
+    .dot { width: 9px; height: 9px; border-radius: 50%; background: #08d4b7; box-shadow: 0 0 12px #08d4b7; }
+    h1 { margin: 0; font-size: clamp(32px, 7vw, 43px); line-height: 1.12; font-weight: 900; letter-spacing: -1.6px; }
+    h1 span { color: #08cbb7; }
+    .subtitle { margin: 12px 0 29px; color: #aab9ca; font-size: 16px; font-weight: 600; }
+    .info-strip {
+      display: flex; align-items: center; justify-content: center; gap: 20px;
+      padding: 17px 12px; margin-bottom: 29px; border-radius: 18px;
+      color: #d5e0eb; background: rgba(255,255,255,.035);
+      border: 1px solid rgba(145,184,215,.13); font-size: 13px; font-weight: 700;
+    }
+    .info-strip span { display: inline-flex; align-items: center; gap: 8px; }
+    .info-strip b { color: #08d4c0; font-size: 17px; }
+    .separator { width: 1px; height: 22px; background: rgba(180,205,225,.2); }
+    .download {
+      min-height: 86px; width: 100%; display: flex; align-items: center; justify-content: center; gap: 15px;
+      padding: 18px 20px; border-radius: 21px; text-decoration: none;
+      color: white; font-size: 21px; font-weight: 900; letter-spacing: .2px;
+      background: linear-gradient(105deg, #0877d9, #079fe9 55%, #0757b4);
+      border: 1px solid #5bd5ff;
+      box-shadow: 0 12px 28px rgba(0,113,220,.25), inset 0 1px 0 rgba(255,255,255,.24);
+      transition: transform .2s ease, filter .2s ease;
+      animation: glow 2.5s ease-in-out infinite;
+    }
+    .download:hover { transform: translateY(-2px); filter: brightness(1.08); }
+    .download:active { transform: scale(.98); }
+    .download svg { width: 29px; height: 29px; flex: 0 0 auto; }
+    @keyframes glow {
+      0%,100% { box-shadow: 0 12px 28px rgba(0,113,220,.25), 0 0 0 0 rgba(0,170,255,.20); }
+      50% { box-shadow: 0 12px 30px rgba(0,113,220,.34), 0 0 0 7px rgba(0,170,255,0); }
+    }
+    .direct { margin: 20px 0 14px; color: #7892a8; font-size: 11px; font-weight: 800; letter-spacing: 2px; }
+    .direct span { color: #9eb5c7; margin-right: 7px; }
+    .help { margin: 0 auto; max-width: 410px; color: #a9bdcc; font-size: 13px; line-height: 1.75; }
+    .footer { margin-top: 28px; color: #657f95; font-size: 10px; line-height: 1.6; }
+    @media (max-width: 420px) {
+      body { padding: 18px 12px; }
+      .shell { padding: 38px 20px 30px; border-radius: 29px; }
+      .logo-wrap { width: 142px; height: 142px; }
+      .info-strip { gap: 12px; font-size: 11px; }
+      .download { min-height: 76px; font-size: 18px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *:before, *:after { animation: none !important; transition: none !important; }
+    }
+  </style>
 </head>
-<body class="flex flex-col items-center justify-between px-4 py-6">
-
-    <!-- Main Container (Mobile First) -->
-    <div class="w-full max-w-md mx-auto flex flex-col items-center text-center space-y-6">
-
-        <!-- Top Badge -->
-        <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-yellow-500/10 border border-yellow-500/30 text-yellow-300 text-xs font-semibold tracking-wider uppercase">
-            <span class="w-2 h-2 rounded-full bg-green-400 animate-ping"></span>
-            India's Most Trusted Platform
-        </div>
-
-        <!-- Circular Logo Section -->
-        <div class="relative mt-2">
-            <div class="absolute -inset-1.5 rounded-full gold-gradient blur opacity-60"></div>
-            <!-- Apne logo image ka naam 'logo.png' rakhein -->
-            <img src="WhatsApp%20Image%202026-12-01%20at%202.14.52%20PM.jpeg" alt="Kismat 555 Logo" class="relative w-32 h-32 rounded-full object-cover border-4 border-yellow-400 shadow-2xl bg-slate-900">
-        </div>
-
-        <!-- Brand Title & Tagline -->
-        <div class="space-y-2">
-            <h1 class="text-4xl font-extrabold tracking-tight gold-text uppercase">
-                KISMAT 555
-            </h1>
-            <p class="text-slate-300 text-sm px-2 leading-relaxed">
-                Fast, Secure & Reliable Experience. Abhi official app download karein aur shuruat karein!
-            </p>
-        </div>
-
-        <!-- Primary CTA Button (Yahan apna link lagayein) -->
-        <div class="w-full pt-2">
-            <a href="https://github.com/kumarrajan62552-coder/kismat-555/raw/refs/heads/main/base%20(1).apk" download="Kismat-555.apk" class="pulse-btn gold-gradient text-slate-950 font-extrabold text-lg w-full py-4 px-6 rounded-2xl flex items-center justify-center gap-3 shadow-lg transform transition active:scale-95">
-                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
-                    <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"></path>
-                </svg>
-                <span>DOWNLOAD APP NOW</span>
-            </a>
-            <p class="text-[11px] text-slate-400 mt-2">100% Safe & Verified • Instant Access</p>
-        </div>
-
-        <!-- Features Grid (Reference Screenshot Style) -->
-        <div class="w-full grid grid-cols-2 gap-3 pt-2 text-left">
-            <div class="bg-slate-900/80 border border-slate-800 p-3.5 rounded-xl flex items-start gap-3">
-                <div class="p-2 rounded-lg bg-yellow-500/10 text-yellow-400 font-bold text-lg">⚡</div>
-                <div>
-                    <h3 class="text-xs font-bold text-white">Fast Service</h3>
-                    <p class="text-[11px] text-slate-400 mt-0.5">24x7 Instant Response</p>
-                </div>
-            </div>
-
-            <div class="bg-slate-900/80 border border-slate-800 p-3.5 rounded-xl flex items-start gap-3">
-                <div class="p-2 rounded-lg bg-yellow-500/10 text-yellow-400 font-bold text-lg">🛡️</div>
-                <div>
-                    <h3 class="text-xs font-bold text-white">100% Safe</h3>
-                    <p class="text-[11px] text-slate-400 mt-0.5">Secure & Verified App</p>
-                </div>
-            </div>
-
-            <div class="bg-slate-900/80 border border-slate-800 p-3.5 rounded-xl flex items-start gap-3">
-                <div class="p-2 rounded-lg bg-yellow-500/10 text-yellow-400 font-bold text-lg">📱</div>
-                <div>
-                    <h3 class="text-xs font-bold text-white">Easy Interface</h3>
-                    <p class="text-[11px] text-slate-400 mt-0.5">Smooth Mobile UI</p>
-                </div>
-            </div>
-
-            <div class="bg-slate-900/80 border border-slate-800 p-3.5 rounded-xl flex items-start gap-3">
-                <div class="p-2 rounded-lg bg-yellow-500/10 text-yellow-400 font-bold text-lg">🎧</div>
-                <div>
-                    <h3 class="text-xs font-bold text-white">24/7 Support</h3>
-                    <p class="text-[11px] text-slate-400 mt-0.5">Dedicated Helpdesk</p>
-                </div>
-            </div>
-        </div>
-
-        <!-- Secondary Action Card -->
-        <div class="w-full bg-slate-900/90 border border-yellow-500/30 rounded-2xl p-4 flex items-center justify-between">
-            <div class="flex items-center gap-3 text-left">
-                <img src="WhatsApp%20Image%202026-12-01%20at%202.14.52%20PM.jpeg" alt="Icon" class="w-11 h-11 rounded-xl border border-yellow-500/50 object-cover">
-                <div>
-                    <h4 class="text-sm font-bold text-white">Kismat 555 Official</h4>
-                    <div class="flex items-center gap-1 text-yellow-400 text-xs">
-                        <span>★★★★★</span>
-                        <span class="text-slate-400 text-[11px]">(4.9)</span>
-                    </div>
-                </div>
-            </div>
-            <a href="https://github.com/kumarrajan62552-coder/kismat-555/raw/refs/heads/main/base%20(1).apk" download="Kismat-555.apk" class="px-4 py-2 rounded-xl bg-yellow-500 hover:bg-yellow-400 text-slate-950 font-bold text-xs transition">
-                GET APP
-            </a>
-        </div>
-
+<body>
+  <main class="shell">
+    <div class="logo-wrap">
+      <img src="WhatsApp%20Image%202026-12-01%20at%202.14.52%20PM.jpeg" alt="Kismat 555 logo">
     </div>
 
-    <!-- Footer -->
-    <footer class="w-full max-w-md mx-auto text-center pt-8 pb-2">
-        <p class="text-[11px] text-slate-500">
-            © 2026 Kismat 555. All Rights Reserved. | 18+ Only
-        </p>
-    </footer>
+    <div class="app-pill"><span class="dot"></span> ANDROID APP</div>
 
+    <h1>KISMAT <span>555</span></h1>
+    <p class="subtitle">Official Android Application</p>
+
+    <div class="info-strip">
+      <span><b>▣</b> Android APK</span>
+      <i class="separator"></i>
+      <span><b>⚡</b> Direct Download</span>
+    </div>
+
+    <a class="download" href="https://github.com/kumarrajan62552-coder/kismat-555/raw/refs/heads/main/base%20(1).apk" download="Kismat-555.apk">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M12 3v12m0 0 5-5m-5 5-5-5M4 17v3h16v-3"/>
+      </svg>
+      DOWNLOAD APK
+    </a>
+
+    <p class="direct"><span>▣</span> DIRECT APK DOWNLOAD</p>
+    <p class="help">Download the APK, open the file on your Android device, and follow the installation prompts.</p>
+
+    <div class="footer">© 2026 Kismat 555. Please review the app details and applicable local laws before installing or using the app.</div>
+  </main>
 </body>
 </html>
